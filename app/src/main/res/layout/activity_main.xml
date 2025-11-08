@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/main_background"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <!-- Area Layar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/display_background_neumorphism"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            tools:text="123 + 456" />
+
+        <TextView
+            android:id="@+id/tvHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="0"
+            android:textColor="@color/black"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <!-- Baris 1 (Tombol % dihapus, Tombol C diperlebar) -->
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="2"
+            android:onClick="onClearClick"
+            android:text="C" />
+        <com.google.android.material.button.MaterialButton
+            style="@style/OperatorButtonStyle"
+            android:onClick="onBackspaceClick"
+            app:icon="@drawable/ic_backspace"
+            app:iconGravity="textStart"
+            app:iconPadding="10dp"
+            app:iconTint="@color/white" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onOperatorClick"
+            android:text="/" />
+
+        <!-- Baris 2 -->
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="7" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="8" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="9" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onOperatorClick"
+            android:text="*" />
+
+        <!-- Baris 3 -->
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="4" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="5" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="6" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onOperatorClick"
+            android:text="-" />
+
+        <!-- Baris 4 -->
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="1" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="2" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="3" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onOperatorClick"
+            android:text="+" />
+
+        <!-- Baris 5 -->
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="2"
+            android:onClick="onDigitClick"
+            android:text="0" />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onDigitClick"
+            android:text="." />
+        <Button
+            style="@style/OperatorButtonStyle"
+            android:onClick="onEqualsClick"
+            android:text="=" />
+
+    </GridLayout>
+
+</LinearLayout>
